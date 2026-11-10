@@ -8,6 +8,5 @@ zipcodes>=1.2
 matplotlib>=3.8
 
 # Notebook figures and PDF reports (not needed to run the dashboard)
--r requirements.txt
 reportlab>=4.0
 jupyter>=1.0

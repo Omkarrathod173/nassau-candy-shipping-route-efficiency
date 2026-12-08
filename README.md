@@ -221,5 +221,4 @@ Open `notebooks/01_shipping_route_efficiency_analysis.ipynb` to follow the analy
 - Sugar and Other divisions are small (350 shipments in total); their route results are indicative only.
 
 ---
-
-**Author:** Omkar Rathod · Data Analyst Intern · [GitHub](https://github.com/Omkarrathod173) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN)
+**Author:** Omkar Banoth · Data Analyst Intern · [GitHub](https://github.com/Omkarrathod173)

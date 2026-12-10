@@ -9,7 +9,7 @@ Deliverables: a reproducible Python pipeline, an analysis notebook, a research r
 | Item | Link |
 |---|---|
 | **Live dashboard (Streamlit)** | https://35bdebymwtbq5kjk9zesbz.streamlit.app/ |
-| **Project walkthrough video** | VIDEO_URL |
+| **Project walkthrough video** | https://drive.google.com/file/d/1og_QNLTi5H1CygkQcOHQyvnocCCZMcBQ/view?usp=drive_link |
 | **Research report (PDF)** | [Research report](https://github.com/Omkarrathod173/nassau-candy-shipping-route-efficiency/blob/main/reports/Nassau_Candy_Route_Efficiency_Research_Report.pdf) |
 | **Executive summary (PDF)** | [Executive summary](https://github.com/Omkarrathod173/nassau-candy-shipping-route-efficiency/blob/main/reports/Nassau_Candy_Route_Efficiency_Executive_Summary.pdf) |
 | **Analysis notebook** | [01_shipping_route_efficiency_analysis.ipynb](https://github.com/Omkarrathod173/nassau-candy-shipping-route-efficiency/blob/main/notebooks/01_shipping_route_efficiency_analysis.ipynb) |
